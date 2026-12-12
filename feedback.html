@@ -12,7 +12,7 @@
       --text: #18181b;
       --muted: #52525b;
       --border: #e4e4e7;
-      --accent: #ff2442;
+      --accent: #cc1939;
       --accent-soft: rgba(255, 36, 66, 0.08);
     }
     @media (prefers-color-scheme: dark) {
@@ -99,7 +99,7 @@
       font-size: 13px;
       color: var(--muted);
     }
-    footer a { color: inherit; }
+    footer a, .lead a { color: inherit; }
   </style>
 </head>
 <body>
@@ -107,22 +107,22 @@
     <header>
       <span class="badge">v3.5.2 · 免费无广告 / Free &amp; Ad-Free</span>
       <h1>小红书 / RedNote 媒体下载扩展 — 反馈与支持</h1>
-      <p class="lead">遇到无法解析、下载失败，或希望扩展支持批量整理等新功能？欢迎通过下方入口联系开发者。</p>
-      <p class="lead" lang="en" style="margin-top:6px;">Feedback, bug reports, and feature requests for the RedNote / Xiaohongshu Media Downloader extension.</p>
+      <p class="lead">遇到下载失败或有功能建议？可以先看看<a href="./guide/">使用教程与常见问题</a>，也可以在下方提交反馈。</p>
+      <p class="lead" lang="en" style="margin-top:6px;">See the <a href="./guide/en/">English guide</a> or send a bug report or feature request.</p>
     </header>
 
     <section class="grid">
       <article class="card">
         <div>
           <h2>🐞 问题反馈 / Bug Report</h2>
-          <p>请附上浏览器名称与版本（Chrome / Edge）、扩展版本（如 3.5.2）、问题类型（视频 / 图文 / 实况 / ZIP）及简要现象。</p>
+          <p>请写明浏览器和扩展版本、笔记类型、点击的按钮和看到的提示。有隐私信息的截图请先打码。</p>
         </div>
         <a id="bugLink" class="btn" href="https://github.com/NaibManco/XHSDownloader-privacy/issues/new?title=%5BBug%5D+" target="_blank" rel="noopener noreferrer">提交问题反馈 / Report Bug</a>
       </article>
 
       <article class="card">
         <div>
-          <h2>💡 提需求与内测 / Feature Request</h2>
+          <h2>💡 功能建议 / Feature Request</h2>
           <p>如果你经常批量保存、整理素材，欢迎告诉我们你最常用的场景与最需要的功能（如自定义命名、跨笔记整理等）。</p>
         </div>
         <a id="featureLink" class="btn" href="https://github.com/NaibManco/XHSDownloader-privacy/issues/new?title=%5BFeature%5D+" target="_blank" rel="noopener noreferrer">提交功能建议 / Request Feature</a>
@@ -131,9 +131,10 @@
       <article class="card">
         <div>
           <h2>⭐ 商店评价 / Store Review</h2>
-          <p>如果这个小工具对你有帮助，欢迎到浏览器扩展商店留下一条评价，让更多创作者和用户找到它。</p>
+          <p>欢迎在安装扩展的商店分享真实体验。哪些地方顺手、哪里遇到了问题，都可以写下来。</p>
         </div>
-        <a class="btn secondary" href="https://chromewebstore.google.com/detail/fokcappbcgcjncnfpdpolgaejhofhjbk/reviews" target="_blank" rel="noopener noreferrer">前往 Chrome 应用商店评价</a>
+        <a class="btn secondary" href="https://chromewebstore.google.com/detail/fokcappbcgcjncnfpdpolgaejhofhjbk/reviews" target="_blank" rel="noopener noreferrer">Chrome 应用商店 ↗</a>
+        <a class="btn secondary" style="margin-top:8px" href="https://microsoftedge.microsoft.com/addons/detail/chladekgfdknfphkcegkflmeedfcfbfi" target="_blank" rel="noopener noreferrer">Microsoft Edge 外接程序 ↗</a>
       </article>
     </section>
 
@@ -148,13 +149,5 @@
     </footer>
   </main>
 
-  <script>
-    // 可选：后续若接入飞书问卷 / Tally / Google Form，只需把链接填入下方变量并推送本页，无需重新发版插件。
-    const EXTERNAL_FORM_URL = '';
-    if (EXTERNAL_FORM_URL) {
-      document.getElementById('bugLink').href = EXTERNAL_FORM_URL;
-      document.getElementById('featureLink').href = EXTERNAL_FORM_URL;
-    }
-  </script>
 </body>
 </html>
