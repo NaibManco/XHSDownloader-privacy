@@ -109,6 +109,8 @@ footer p{max-width:630px}
  .play span{font-size:13px;padding:8px 14px}
  figcaption{font-size:12px;padding:13px 0 0}
  figure{margin-top:26px}
+ .hero small{display:block}
+ h2,.hero small{text-wrap:balance}
  .steps{margin-top:24px}
  .example{padding:20px}
  .files{font-size:13px}
@@ -117,3 +119,21 @@ footer p{max-width:630px}
  .bottom-links{gap:14px}
 }
 @media(max-width:365px){nav a:first-child{display:none}.button::after{display:none}}
+.compare{padding:clamp(37px,5vw,74px) 0;border-top:1px solid var(--line)}
+.compare table{width:100%;border-collapse:collapse;margin:24px 0;text-align:left}
+.compare th,.compare td{padding:15px 18px 15px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.compare thead th{color:var(--soft);font-size:14px}
+.compare tbody th{width:26%;font-weight:600}
+.compare td:nth-child(2){width:21%;color:#12615f;font-weight:650}
+.compare td:last-child{color:var(--soft);padding-right:0}
+.jump{display:flex;gap:10px 24px;flex-wrap:wrap;font-size:15px;color:var(--rose)}
+.jump a:hover{text-decoration:underline}
+:target{scroll-margin-top:24px}
+details:target summary{color:var(--rose)}
+@media(max-width:620px){
+ .compare table{table-layout:fixed;font-size:14px}
+ .compare th,.compare td{padding:12px 9px 12px 0;overflow-wrap:anywhere}
+ .compare th:first-child{width:27%}
+ .compare th:nth-child(2){width:25%}
+ .jump{gap:8px 15px;font-size:14px}
+}

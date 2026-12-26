@@ -22,3 +22,14 @@ movie.addEventListener('ended', () => {
   movie.currentTime = 0;
   showPoster();
 });
+
+// A copied link should reveal the answer even when the section starts collapsed.
+function revealAnswer() {
+  const target = document.getElementById(location.hash.slice(1));
+  if (target instanceof HTMLDetailsElement) target.open = true;
+}
+window.addEventListener('hashchange', revealAnswer);
+document.querySelector('.jump').addEventListener('click', (event) => {
+  if (event.target.hash === location.hash) revealAnswer();
+});
+revealAnswer();
